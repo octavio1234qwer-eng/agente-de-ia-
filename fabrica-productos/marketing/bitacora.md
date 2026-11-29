@@ -22,3 +22,4 @@
 | 2026-11-28 06:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
 | 2026-11-28 12:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
 | 2026-11-28 18:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
+| 2026-11-29 00:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
