@@ -23,3 +23,4 @@
 | 2026-11-28 12:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
 | 2026-11-28 18:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
 | 2026-11-29 00:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
+| 2026-12-02 21:33 UTC | — | 0 | $0 | Solo medición (15 rondas acumuladas del 29-nov al 2-dic, consolidadas); publicación en pausa hasta confirmación del usuario |
