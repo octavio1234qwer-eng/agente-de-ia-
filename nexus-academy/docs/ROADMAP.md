@@ -107,3 +107,8 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - Pinterest: la cuenta conectada en Buffer no tiene tableros. Crea al menos un tablero (p. ej. "Imprimibles para fiestas") para poder programar pines.
 - Credenciales de producción: Supabase (proyecto en la nube), Stripe, Mercado Pago, PayPal, Resend, Anthropic.
 - Dominio y cuenta de hosting para desplegar.
+
+### Turno 2026-12-02 (21:30 UTC)
+- Hecho: cola de Buffer estaba vacía en X y LinkedIn; programadas 3 publicaciones en cada uno (intercambio de regalos, lotería, guía gratis de precios, costeo de platillos, checklist de posada). Solo enlaces existentes, sin descuentos ni cifras inventadas.
+- Ventas 1 nov – 2 dic: $0 (0 unidades).
+- Bloqueado por el usuario: subir `academia-online-kit.zip` (v1.3) al borrador de Gumroad para poder publicarlo; hacer privado el repositorio; credenciales de producción.
