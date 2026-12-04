@@ -120,3 +120,4 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - Bloqueado por el usuario: subir el ZIP a Gumroad, aprobar posts en X, decidir si la rutina pasa a cada 6 h, hacer privado el repo, credenciales de producción.
 - 2026-12-04 03:54 UTC: sin cambios (ZIP aún falta en Gumroad, ventas $0, LinkedIn 5 programadas, X vacío sin aprobación).
 - 2026-12-04 04:54 UTC: sin cambios (ZIP aún falta, ventas $0, LinkedIn 5 programadas, X vacío sin aprobación).
+- 2026-12-04 05:54 UTC: sin cambios (ZIP aún falta, ventas $0).
