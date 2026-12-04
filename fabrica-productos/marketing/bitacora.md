@@ -27,3 +27,4 @@
 | 2026-12-03 12:22 UTC | — | 0 | $0 | Usuario dijo «publica»; el despliegue de canastas y tarifa freelance quedó esperando aprobación en pantalla y no corrió. Reintentar cuando el usuario apruebe |
 | 2026-12-04 00:21 UTC | — | 0 | $0 | Despliegue de canastas/tarifa freelance interrumpido otra vez por el usuario; no se reintenta. Solo medición |
 | 2026-12-04 06:21 UTC | — | 0 | $0 | Solo medición; despliegue pendiente de que el usuario lo apruebe en pantalla |
+| 2026-12-04 18:21 UTC | — | 0 | $0 | Despliegue de canastas/tarifa freelance lanzado a las 12:21 e interrumpido por el usuario; no se reintenta sin nueva instrucción. Solo medición |
