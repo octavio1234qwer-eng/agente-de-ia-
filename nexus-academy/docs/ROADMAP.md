@@ -112,3 +112,9 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - Hecho: cola de Buffer estaba vacía en X y LinkedIn; programadas 3 publicaciones en cada uno (intercambio de regalos, lotería, guía gratis de precios, costeo de platillos, checklist de posada). Solo enlaces existentes, sin descuentos ni cifras inventadas.
 - Ventas 1 nov – 2 dic: $0 (0 unidades).
 - Bloqueado por el usuario: subir `academia-online-kit.zip` (v1.3) al borrador de Gumroad para poder publicarlo; hacer privado el repositorio; credenciales de producción.
+
+## Turno 2026-12-04 (02:54 UTC)
+- Hecho: revisión de Gumroad y Buffer. Ventas 5 nov – 4 dic: $0 (0 unidades).
+- Borrador del kit ($79): sigue sin academia-online-kit.zip (solo licencia y guía). No se publica.
+- Buffer: LinkedIn con 5 programadas (4, 6, 8, 10 y 14 dic). X sin publicaciones programadas; no se agregan sin aprobación del usuario.
+- Bloqueado por el usuario: subir el ZIP a Gumroad, aprobar posts en X, decidir si la rutina pasa a cada 6 h, hacer privado el repo, credenciales de producción.
