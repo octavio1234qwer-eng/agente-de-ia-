@@ -131,3 +131,4 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - 2026-12-04 13:54 UTC: sin cambios (ZIP aún falta, ventas $0).
 - 2026-12-04 14:54 UTC: sin cambios (ZIP aún falta, ventas $0).
 - 2026-12-04 15:54 UTC: sin cambios (ZIP aún falta, ventas $0).
+- 2026-12-04 16:54 UTC: Buffer revisado: LinkedIn 4 programadas (6, 8, 10, 14 dic), sin errores; X vacío. ZIP aún falta, ventas $0.
