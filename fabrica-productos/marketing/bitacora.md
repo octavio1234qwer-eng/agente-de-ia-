@@ -25,3 +25,4 @@
 | 2026-11-29 00:21 UTC | — | 0 | $0 | Solo medición; publicación en pausa hasta confirmación del usuario |
 | 2026-12-02 21:33 UTC | — | 0 | $0 | Solo medición (15 rondas acumuladas del 29-nov al 2-dic, consolidadas); publicación en pausa hasta confirmación del usuario |
 | 2026-12-03 12:22 UTC | — | 0 | $0 | Usuario dijo «publica»; el despliegue de canastas y tarifa freelance quedó esperando aprobación en pantalla y no corrió. Reintentar cuando el usuario apruebe |
+| 2026-12-04 00:21 UTC | — | 0 | $0 | Despliegue de canastas/tarifa freelance interrumpido otra vez por el usuario; no se reintenta. Solo medición |
