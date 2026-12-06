@@ -179,3 +179,4 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - 2026-12-06 13:54 UTC: sin cambios (ZIP aún falta, ventas $0).
 - 2026-12-06 14:54 UTC: post LinkedIn 6 dic enviado OK (14:23); quedan 3 programadas (8, 10, 14 dic). ZIP aún falta, ventas $0.
 - 2026-12-06 15:54 UTC: sin cambios (ZIP aún falta, ventas $0).
+- 2026-12-06 16:54 UTC: sin cambios (ZIP aún falta, ventas $0).
