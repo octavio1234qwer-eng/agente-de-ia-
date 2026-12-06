@@ -184,3 +184,4 @@ saber qué sigue. Marcar `[x]` solo cuando esté construido **y probado**.
 - 2026-12-06 18:54 UTC: sin cambios (ZIP aún falta, ventas $0).
 - 2026-12-06 19:54 UTC: sin cambios (ZIP aún falta, ventas $0).
 - 2026-12-06 20:54 UTC: sin cambios (ZIP aún falta, ventas $0).
+- 2026-12-06 21:54 UTC: sin cambios (ZIP aún falta, ventas $0).
