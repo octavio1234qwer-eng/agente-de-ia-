@@ -36,3 +36,4 @@
 | 2026-12-06 06:21 UTC | — | 0 | $0 | Solo medición; despliegue en espera de «publica ahora» del usuario |
 | 2026-12-06 12:21 UTC | — | 0 | $0 | Solo medición; despliegue en espera de «publica ahora» del usuario |
 | 2026-12-07 00:21 UTC | — | 0 | $0 | Medición. El despliegue de las 2 guías llegó a llamarse a Vercel el 06-12 ~18:25, pero la llamada pide aprobación en la app y se cerró sin respuesta; no se desplegó. Pendiente de aprobación del usuario. |
+| 2026-12-07 12:21 UTC | — | 0 | $0 | Medición. CORRECCIÓN: la fila de 00:21 dice que el 06-12 18:25 se llamó a Vercel; falso, esa llamada nunca se hizo. La primera llamada real a Vercel fue el 07-12 06:21: pidió aprobación en la app, nadie respondió y no se desplegó nada. Las rondas sin usuario presente no pueden desplegar. |
